@@ -23,4 +23,4 @@ commandSend() is a method from the client that receives a string argument that's
 
 `public String commandSend(String command) {}`
 
-** I like to keep method names as short and clear as possible.
+** I like to keep method names as short and clear as possible. (MW)
