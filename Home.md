@@ -16,3 +16,9 @@ _**## Classes:**_
 `public class Project1`
 
 _**## Methods:**_
+
+Basically, I think overloaded methods might be a good choice here. 
+
+commandSend() is a method from the client that receives a string argument that's sent to the server. The argument String command is one of the linux commands that will be sent to the server.
+
+`public String commandSend(String command) {}`
