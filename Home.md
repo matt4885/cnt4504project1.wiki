@@ -22,3 +22,5 @@ Basically, I think overloaded methods might be a good choice here.
 commandSend() is a method from the client that receives a string argument that's sent to the server. The argument String command is one of the linux commands that will be sent to the server.
 
 `public String commandSend(String command) {}`
+
+** I like to keep method names as short and clear as possible.
