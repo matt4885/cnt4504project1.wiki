@@ -21,6 +21,11 @@ _**## Classes:**_
 
 _**## Methods:**_
 
+printError() is a method from the client or server that is passed a string argument that will either depending on the overloaded method, either prints the method and quits the program (iff there is no command line arguments passed to the file when ran) or just prints an error and returns to the subroutine. 
+
+`public String printError(String error) {}`
+
+
 Basically, I think overloaded methods might be a good choice here. 
 
 commandSend() is a method from the client that receives a string argument that's sent to the server. The argument String command is one of the linux commands that will be sent to the server.
